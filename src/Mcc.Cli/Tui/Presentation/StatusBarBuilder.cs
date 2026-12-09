@@ -156,6 +156,20 @@ internal static class StatusBarBuilder
             "dolphins_grace" => ("🐬", Rgb(135, 206, 235)),
             "bad_omen" => ("🏴", Rgb(0, 100, 0)),
             "hero_of_the_village" => ("🎉", Rgb(255, 215, 0)),
+
+            // The 26.x-era effects the legacy enum never carried. Colours are the vanilla MobEffect
+            // constructor ints (26.4-decompiled MobEffects.java), in registry order; freezing is the
+            // FreezingMobEffect colour 10415854 = 0x9EEEEE.
+            "darkness" => ("🌑", Rgb(41, 39, 33)),
+            "trial_omen" => ("🗝", Rgb(22, 166, 166)),
+            "raid_omen" => ("🗡", Rgb(222, 69, 8)),
+            "wind_charged" => ("🌪", Rgb(220, 175, 255)),
+            "weaving" => ("🕸", Rgb(120, 105, 90)),
+            "oozing" => ("🟢", Rgb(153, 255, 163)),
+            "infested" => ("🦠", Rgb(140, 155, 188)),
+            "breath_of_the_nautilus" => ("🐚", Rgb(15, 255, 238)),
+            "freezing" => ("❄", Rgb(158, 238, 238)),
+
             _ => ("✦", Rgb(200, 200, 200)),
         };
     }
